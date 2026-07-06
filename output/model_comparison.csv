@@ -1,0 +1,4 @@
+,Accuracy,Bal Acc,Macro F1,Weighted F1
+Logistic,0.6395,0.6608,0.6272,0.6425
+XGBoost,0.7655,0.7592,0.7694,0.7639
+LightGBM,0.7493,0.7632,0.7625,0.7526
