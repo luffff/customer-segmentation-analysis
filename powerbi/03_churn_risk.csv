@@ -1,0 +1,17 @@
+﻿customer_segment,churn_level,人数
+High_Value,低风险,9
+High_Value,中低风险,3327
+High_Value,中高风险,1095
+High_Value,高风险,20
+Loyal,低风险,2
+Loyal,中低风险,4402
+Loyal,中高风险,3238
+Loyal,高风险,42
+Occasional,低风险,1
+Occasional,中低风险,3801
+Occasional,中高风险,13307
+Occasional,高风险,1457
+Regular,低风险,1
+Regular,中低风险,2874
+Regular,中高风险,7939
+Regular,高风险,500
